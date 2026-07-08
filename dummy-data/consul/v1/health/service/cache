@@ -1,0 +1,26 @@
+[
+  {
+    "Node": {
+      "Node": "cache-01",
+      "Address": "10.0.0.31"
+    },
+    "Service": {
+      "ID": "cache-01",
+      "Service": "cache",
+      "Tags": ["internal"],
+      "Address": "cache.service.consul",
+      "Port": 6379,
+      "Meta": {
+        "environment": "dev",
+        "description": "Redis cache"
+      }
+    },
+    "Checks": [
+      {
+        "CheckID": "service:cache-01",
+        "Name": "TCP health",
+        "Status": "critical"
+      }
+    ]
+  }
+]

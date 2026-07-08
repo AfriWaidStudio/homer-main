@@ -1,0 +1,27 @@
+[
+  {
+    "Node": {
+      "Node": "db-01",
+      "Address": "10.0.0.21"
+    },
+    "Service": {
+      "ID": "db-01",
+      "Service": "db",
+      "Tags": ["internal"],
+      "Address": "db.service.consul",
+      "Port": 5432,
+      "Meta": {
+        "environment": "prod",
+        "description": "Primary database",
+        "scheme": "http"
+      }
+    },
+    "Checks": [
+      {
+        "CheckID": "service:db-01",
+        "Name": "TCP health",
+        "Status": "warning"
+      }
+    ]
+  }
+]

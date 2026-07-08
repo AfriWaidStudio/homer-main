@@ -1,0 +1,28 @@
+[
+  {
+    "Node": {
+      "Node": "web-01",
+      "Address": "10.0.0.11"
+    },
+    "Service": {
+      "ID": "web-01",
+      "Service": "web",
+      "Tags": ["sla:max", "public"],
+      "Address": "web.service.consul",
+      "Port": 8080,
+      "Meta": {
+        "environment": "prod",
+        "description": "Public web frontend",
+        "icon": "web",
+        "url": "https://web.example.com"
+      }
+    },
+    "Checks": [
+      {
+        "CheckID": "service:web-01",
+        "Name": "HTTP health",
+        "Status": "passing"
+      }
+    ]
+  }
+]
